@@ -1,4 +1,5 @@
 import 'package:chart_barchart_app/view/home.dart';
+
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,6 +18,7 @@ class MyApp extends StatelessWidget {
         ),
       ),
       home: const Home(),
+      // home: const Pie(),
       // home: const Line(),
       // home: const Scatter(),
       // home: const MultiLines(),

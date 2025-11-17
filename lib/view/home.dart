@@ -1,6 +1,7 @@
 import 'package:chart_barchart_app/view/bar.dart';
 import 'package:chart_barchart_app/view/line.dart';
 import 'package:chart_barchart_app/view/multi_lines.dart';
+import 'package:chart_barchart_app/view/pie.dart';
 import 'package:chart_barchart_app/view/scatter.dart';
 import 'package:flutter/material.dart';
 
@@ -18,7 +19,7 @@ class _HomeState extends State<Home>
   @override
   void initState() {
     super.initState();
-    controller = TabController(length: 4, vsync: this);
+    controller = TabController(length: 5, vsync: this);
   }
 
   @override
@@ -32,7 +33,13 @@ class _HomeState extends State<Home>
       ),
       body: TabBarView(
         controller: controller,
-        children: [Bar(), Line(), Scatter(), MultiLines()],
+        children: [
+          Bar(),
+          Line(),
+          Scatter(),
+          MultiLines(),
+          Pie(),
+        ],
       ),
       bottomNavigationBar: Container(
         color: Colors.white, //바컨테이너의 색깔
@@ -50,6 +57,7 @@ class _HomeState extends State<Home>
               icon: Icon(Icons.looks_4),
               text: "MultiLines",
             ),
+            Tab(icon: Icon(Icons.looks_5), text: "Pie"),
           ],
         ),
       ),
